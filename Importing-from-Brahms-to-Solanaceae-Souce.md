@@ -37,7 +37,7 @@ Open this in Excel, edit it as needed, making sure your headers and columns matc
 may need to convert them in Excel from a date format into a text format using =TEXT($A1,"YYYY/MM/DD") where $A1 is
 the column/row containing the date then 'pasting special' values into a new column with the appropriate header, and
 deleting the old column.
-  - If you have a lot of specimens (let's say 8000+) you may want to break the import up into multiple files.
+   - If you have a lot of specimens (let's say 8000+) you may want to break the import up into multiple files.
 
 You can then import it into your scratchpad using the standard Excel import method by going to Import->Nodes Excel file import ->
 Specimen/Observation
