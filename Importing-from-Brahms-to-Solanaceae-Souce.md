@@ -5,11 +5,15 @@ imported into Scratchpads. This only provides a mechanism to import into Scratch
 
 The backbone of a Scratchpad is the biological classification. Follow these steps to import your classification from Brahms.
 
-1. Enable 'Publish online' in Brahms by going to Utilities/My setup and under the 'Active modules' tab ticking Publishing online
-2. Select 'Export to Scratchpads' from the Publish Online menu option
+1. Enable 'Publish online' in Brahms by going to Utilities/My setup and under the 'Active modules' tab ticking Publishing online  
+![](https://github.com/NaturalHistoryMuseum/scratchpads2-solanaceaesource/raw/wki-images/brahms-1.png)
+2. Select 'Export to Scratchpads' from the Publish Online menu option  
+![](https://github.com/NaturalHistoryMuseum/scratchpads2-solanaceaesource/raw/wki-images/brahms-2.png)
 3. Select 'Taxa only' from 'Data category to process' and set any restrictions you require. Then click the 'Create
-transfer files' button . This will create a comma delimited file (.csv) which can then be imported in to Excel.
+transfer files' button . This will create a comma delimited file (.csv) which can then be imported in to Excel.  
+![](https://github.com/NaturalHistoryMuseum/scratchpads2-solanaceaesource/raw/wki-images/brahms-3.png)  
 Once you have it in Excel, edit it as needed and save it as a .xls file, You can then import it into your scratchpad using the standard Excel import method.
+![](https://github.com/NaturalHistoryMuseum/scratchpads2-solanaceaesource/raw/wki-images/brahms-4.png)
 4. You can view a help video on using excel files for importing classifications at
 http://help.scratchpads.eu/w/Create_an_excel_file_for_a_biological_classification_import_video
 Other help videos are available including one on adding a classification (vocabulary) at http://help.scratchpads.eu/w/Add_a_vocabulary_video
@@ -19,7 +23,8 @@ http://help.scratchpads.eu/w/Add_a_biological_classification:_Import_your_own_cl
 ## Importing locations, people and specimens
 1. Select 'Export to Scratchpads' from the Publish Online menu option as above
 2. Select 'Botanical records/specimens/localities' from 'Data category to process' and set any restrictions you
-require. Then click the 'Create transfer files' button
+require. Then click the 'Create transfer files' button.  
+![](https://github.com/NaturalHistoryMuseum/scratchpads2-solanaceaesource/raw/wki-images/brahms-5.png)
 
 This will create three comma delimited files (.csv) which can then be imported into Excel, one for locations, one for people (collectors) and one for specimens.
 
